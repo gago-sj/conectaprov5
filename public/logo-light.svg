@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+  <rect width="240" height="80" rx="14" fill="#ffffff"/>
+  <circle cx="36" cy="40" r="10" fill="#2563eb"/>
+  <circle cx="80" cy="26" r="8" fill="#f97316"/>
+  <circle cx="80" cy="54" r="8" fill="#22c55e"/>
+  <line x1="44" y1="40" x2="72" y2="26" stroke="#3b82f6" stroke-width="4"/>
+  <line x1="44" y1="40" x2="72" y2="54" stroke="#3b82f6" stroke-width="4"/>
+  <text x="98" y="50" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#0f172a">ConectaPro</text>
+</svg>
